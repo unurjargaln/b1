@@ -1,0 +1,38 @@
+<html>
+<head>
+    <style>
+    body{
+        background-color: aquamarine;
+    }
+    a{
+        text-decoration: none;
+        padding: 20px;
+    }
+
+</style>
+</head>
+<body>
+    N-ээс m хүртэлх тоонуудын нийлбэрийг ол<div class="br"></div>
+     <a href="super1.html">Бодлого№1</a><br>
+        <a href="super2.html">Бодлого№2</a><br>
+    <input type="number" id="too" ><br>
+    <input type="number" id="super"><br>
+
+    <button onclick="a()">Add</button>
+
+    <script>
+        function a() {
+            var n, m, i, e = 0;
+
+            n = Number(document.getElementById("too").value);
+            m = Number(document.getElementById("super").value);
+
+            for (i = n; i <= m; i++) {
+                e = e + i;
+            }
+
+            window.alert(e);
+        }
+    </script>
+</body>
+</html>

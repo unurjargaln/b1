@@ -1,0 +1,31 @@
+<html>
+    <head>
+<style>
+    body{
+        background-color: pink;
+    }
+    a{
+        text-decoration: none;
+        padding: 20px;
+    }
+
+</style>
+    </head>
+    <body>
+        Өгөгдсөн бүхэл тооны сүүлийн цифрийг ол<div class="br"></div>
+        <a href="super1.html">Бодлого№1</a><br>
+        <a href="super2.html">Бодлого№2</a><br>
+        <input type="number" id="h"/><br>
+        <button onclick="a()">Last digit</button>
+        <p id="result"></p>
+        <script>
+        function a(){
+            var b,c;
+            b=document.getElementById("h").value;
+            b=Number(b);
+            c=b%10;
+            document.getElementById("result").innerHTML=c;
+        }
+        </script>
+    </body>
+</html>
